@@ -1,0 +1,608 @@
+.services {
+  position: relative;
+  padding-block: clamp(4.75rem, 8.5vw, 8.25rem);
+  background-color: var(--color-paper);
+}
+
+.services-head {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.services-intro {
+  max-width: 27rem;
+  font-size: 0.97rem;
+  line-height: 1.72;
+  color: var(--color-slate-ink);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.svc-home,
+.svc-intercity,
+.svc-graphite {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 767px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .svc-home,
+  .svc-intercity,
+  .svc-light,
+  .svc-gray,
+  .svc-graphite {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .services-head {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: end;
+    gap: 1.25rem;
+  }
+
+  .services-head > :first-child {
+    grid-column: span 8;
+  }
+
+  .services-head > :nth-child(2) {
+    grid-column: span 4;
+    padding-bottom: 0.35rem;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+
+  .svc-home {
+    grid-column: span 7;
+  }
+
+  .svc-intercity {
+    grid-column: span 5;
+  }
+
+  .svc-light,
+  .svc-gray,
+  .svc-graphite {
+    grid-column: span 4;
+  }
+}
+
+/* ---------- Kart temelleri ---------- */
+
+.svc-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(1.35rem, 2.3vw, 2.1rem);
+  overflow: hidden;
+  border-radius: 6px;
+  transition:
+    transform 0.4s var(--ease-out-expo),
+    box-shadow 0.4s var(--ease-out-expo);
+}
+
+.svc-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.svc-dark,
+.svc-home {
+  background-color: var(--color-ink);
+  color: #fff;
+}
+
+.svc-home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 88% 8%, rgba(45, 99, 245, 0.42), transparent 44%),
+    radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1.2px);
+  background-size:
+    100% 100%,
+    22px 22px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.35) 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.35) 72%, transparent 100%);
+}
+
+.svc-blue,
+.svc-intercity {
+  background-color: var(--color-cobalt);
+  color: #fff;
+}
+
+.svc-intercity::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 100% 0%, rgba(255, 255, 255, 0.2), transparent 38%),
+    radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1.2px);
+  background-size:
+    100% 100%,
+    22px 22px;
+  -webkit-mask-image: linear-gradient(135deg, transparent 25%, #000 100%);
+  mask-image: linear-gradient(135deg, transparent 25%, #000 100%);
+}
+
+.svc-light {
+  background-color: #fff;
+  color: var(--color-ink);
+  border: 1px solid #d6dde8;
+}
+
+.svc-gray {
+  background-color: #e6ebf3;
+  color: var(--color-ink);
+  border: 1px solid #d3dbe8;
+}
+
+.svc-graphite {
+  background-color: var(--color-graphite);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.svc-card:hover {
+  transform: translateY(-5px);
+}
+
+.svc-light:hover,
+.svc-gray:hover {
+  box-shadow: 8px 9px 0 rgba(7, 9, 13, 0.11);
+}
+
+.svc-home:hover,
+.svc-graphite:hover {
+  box-shadow: 0 26px 46px -28px rgba(7, 9, 13, 0.65);
+}
+
+.svc-intercity:hover {
+  box-shadow: 0 26px 42px -24px rgba(31, 79, 212, 0.7);
+}
+
+/* ---------- Kart içi tipografi ---------- */
+
+.svc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9eafc8;
+}
+
+.svc-blue .svc-top,
+.svc-intercity .svc-top {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.svc-light .svc-top,
+.svc-gray .svc-top {
+  color: #5a687d;
+}
+
+.svc-chip {
+  padding: 0.28rem 0.5rem;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  font-size: 0.55rem;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+  opacity: 0.82;
+}
+
+.svc-icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 2.85rem;
+  height: 2.85rem;
+  border: 1px solid rgba(143, 176, 255, 0.28);
+  border-radius: 4px;
+  background-color: rgba(143, 176, 255, 0.12);
+  color: var(--color-sky);
+  transition: transform 0.35s var(--ease-out-expo);
+}
+
+.svc-light .svc-icon,
+.svc-gray .svc-icon {
+  border-color: rgba(45, 99, 245, 0.2);
+  background-color: #edf2ff;
+  color: var(--color-cobalt);
+}
+
+.svc-card:hover .svc-icon {
+  transform: translateY(-3px);
+}
+
+.svc-title {
+  margin-top: 0.95rem;
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+  line-height: 0.99;
+  letter-spacing: -0.038em;
+  text-wrap: balance;
+}
+
+.svc-home .svc-title,
+.svc-intercity .svc-title {
+  font-size: clamp(1.95rem, 2.9vw, 2.55rem);
+}
+
+.svc-copy {
+  margin-top: 0.8rem;
+  max-width: 35rem;
+  font-size: 0.93rem;
+  line-height: 1.68;
+}
+
+.svc-dark .svc-copy,
+.svc-graphite .svc-copy {
+  color: #b4c0d1;
+}
+
+.svc-blue .svc-copy {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.svc-light .svc-copy,
+.svc-gray .svc-copy {
+  color: #4d5a6e;
+}
+
+.svc-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 1.65rem;
+}
+
+.svc-foot-note {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #91a1b9;
+}
+
+.svc-blue .svc-foot-note {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.svc-light .svc-foot-note,
+.svc-gray .svc-foot-note {
+  color: #637086;
+}
+
+.svc-arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.35rem;
+  height: 2.35rem;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 50%;
+  color: #fff;
+  transition:
+    transform 0.35s var(--ease-out-expo),
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.svc-light .svc-arrow,
+.svc-gray .svc-arrow {
+  border-color: #c4cedd;
+  color: var(--color-ink);
+}
+
+.svc-card:hover .svc-arrow {
+  transform: translate(2px, -2px);
+}
+
+.svc-home:hover .svc-arrow,
+.svc-graphite:hover .svc-arrow {
+  border-color: var(--color-cobalt);
+  background-color: var(--color-cobalt);
+  color: #fff;
+}
+
+.svc-intercity:hover .svc-arrow {
+  border-color: #fff;
+  background-color: #fff;
+  color: var(--color-cobalt);
+}
+
+.svc-light:hover .svc-arrow,
+.svc-gray:hover .svc-arrow {
+  border-color: var(--color-ink);
+  background-color: var(--color-ink);
+  color: #fff;
+}
+
+/* ---------- Evden eve kartı ---------- */
+
+.svc-home-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.svc-route {
+  width: 100%;
+  max-width: 17rem;
+  padding: 0.9rem 1rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.045);
+}
+
+.svc-route-label {
+  font-family: var(--font-mono);
+  font-size: 0.57rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #96a7c0;
+}
+
+.svc-route-track {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: start;
+  column-gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.svc-route-end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  color: #e8eef8;
+}
+
+.svc-route-end--dest {
+  color: var(--color-sky);
+}
+
+.svc-route-end small {
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: #93a2ba;
+}
+
+.svc-route-line {
+  position: relative;
+  height: 2px;
+  margin-top: 0.6rem;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(143, 176, 255, 0.65) 0 5px,
+    transparent 5px 10px
+  );
+}
+
+.svc-route-truck {
+  position: absolute;
+  top: 50%;
+  left: 0.95rem;
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border: 1px solid #6f96ff;
+  border-radius: 3px;
+  background-color: var(--color-cobalt);
+  color: #fff;
+  transform: translate(-50%, -50%);
+  animation: svc-truck-move 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
+}
+
+@keyframes svc-truck-move {
+  from {
+    left: 0.95rem;
+  }
+  to {
+    left: calc(100% - 0.95rem);
+  }
+}
+
+.svc-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.35rem;
+  padding: 0;
+  list-style: none;
+}
+
+.svc-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+  background-color: rgba(255, 255, 255, 0.04);
+  font-size: 0.77rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #d6dfed;
+}
+
+.svc-list svg {
+  flex: none;
+  color: var(--color-sky);
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .svc-home-main {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 2rem;
+  }
+
+  .svc-route {
+    flex: 0 0 15.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .svc-home-main {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 1.6rem;
+  }
+
+  .svc-route {
+    flex: 0 0 14.6rem;
+  }
+}
+
+/* ---------- Şehirler arası kartı ---------- */
+
+.svc-81-wrap {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.8rem;
+  margin-top: -0.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.svc-81 {
+  font-family: var(--font-display);
+  font-size: clamp(6.2rem, 9.5vw, 9.5rem);
+  font-weight: 800;
+  font-stretch: 80%;
+  line-height: 0.7;
+  letter-spacing: -0.07em;
+  color: #fff;
+}
+
+.svc-81-label {
+  padding-bottom: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #dce7ff;
+}
+
+.svc-intercity .svc-title {
+  margin-top: 0.2rem;
+}
+
+.svc-plates {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.7rem 1rem;
+  margin-top: 1.25rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.svc-plates-label {
+  font-family: var(--font-mono);
+  font-size: 0.57rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.svc-plates-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.svc-plate {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.27rem 0.46rem;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+
+.svc-plate svg {
+  opacity: 0.72;
+}
+
+/* ---------- Küçük kartlar ---------- */
+
+.svc-light,
+.svc-gray,
+.svc-graphite {
+  min-height: 20rem;
+}
+
+.svc-light .svc-title,
+.svc-gray .svc-title,
+.svc-graphite .svc-title {
+  max-width: 16ch;
+}
+
+@media (min-width: 1024px) {
+  .svc-light,
+  .svc-gray,
+  .svc-graphite {
+    min-height: 21.5rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .svc-card {
+    padding: 1.25rem;
+  }
+
+  .svc-route {
+    max-width: none;
+  }
+}

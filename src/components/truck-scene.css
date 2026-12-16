@@ -1,0 +1,199 @@
+.truck-stage {
+  position: relative;
+  width: 100%;
+  --px: 0;
+  --py: 0;
+}
+
+.truck-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.ts-far,
+.ts-mid {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ts-far {
+  transform: translate(calc(var(--px) * 8px), calc(var(--py) * 5px));
+}
+
+.ts-mid {
+  transform: translate(calc(var(--px) * -12px), calc(var(--py) * -4px));
+}
+
+.ts-cloud-a {
+  animation: ts-cloud 6.5s ease-in-out infinite alternate;
+}
+
+.ts-cloud-b {
+  animation: ts-cloud 8s ease-in-out -2.5s infinite alternate-reverse;
+}
+
+.ts-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ts-wheel-spin 0.9s linear infinite;
+  will-change: transform;
+}
+
+.ts-body {
+  animation: ts-bob 1.8s ease-in-out infinite;
+}
+
+.ts-lane {
+  animation: ts-lane 1.05s linear infinite;
+}
+
+.ts-puff {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ts-puff 2.4s ease-out infinite;
+}
+
+.ts-puff-2 {
+  animation-delay: 0.8s;
+}
+
+.ts-puff-3 {
+  animation-delay: 1.6s;
+}
+
+.ts-speed line {
+  animation: ts-speed 1.1s ease-in-out infinite alternate;
+}
+
+.ts-speed-2 {
+  animation-delay: -0.35s !important;
+}
+
+.ts-speed-3 {
+  animation-delay: -0.7s !important;
+}
+
+.ts-sign-plate {
+  transform-box: view-box;
+  transform-origin: 657px 338px;
+  animation: ts-sway 4.8s ease-in-out infinite alternate;
+}
+
+.ts-brand {
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 800;
+  font-stretch: 88%;
+  letter-spacing: -3px;
+}
+
+.ts-brand-sub {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 5.4px;
+}
+
+.ts-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.ts-band-text {
+  font-family: var(--font-mono);
+  font-size: 11.2px;
+  font-weight: 700;
+  letter-spacing: 1.15px;
+}
+
+.ts-sign-num {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  font-stretch: 90%;
+  letter-spacing: -1.5px;
+  fill: #0a0e16;
+}
+
+.ts-sign-sub {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  fill: #2d63f5;
+}
+
+@keyframes ts-wheel-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ts-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.2px);
+  }
+}
+
+@keyframes ts-lane {
+  to {
+    stroke-dashoffset: -144;
+  }
+}
+
+@keyframes ts-puff {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.4);
+  }
+  18% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-66px, -24px) scale(2.1);
+  }
+}
+
+@keyframes ts-speed {
+  from {
+    opacity: 0.25;
+    transform: translateX(6px);
+  }
+  to {
+    opacity: 0.95;
+    transform: translateX(-8px);
+  }
+}
+
+@keyframes ts-cloud {
+  from {
+    transform: translateX(-8px);
+  }
+  to {
+    transform: translateX(10px);
+  }
+}
+
+@keyframes ts-sway {
+  from {
+    transform: rotate(-1.4deg);
+  }
+  to {
+    transform: rotate(1.4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ts-far,
+  .ts-mid {
+    transform: none;
+  }
+}
