@@ -54,9 +54,9 @@ export function TruckScene() {
         role="img"
         aria-labelledby="truck-scene-title truck-scene-desc"
       >
-        <title id="truck-scene-title">Yeni adresine doğru yola çıkan nakliye kamyonu</title>
+        <title id="truck-scene-title">Ticari yükünüzü taşıyan nakliye kamyonu</title>
         <desc id="truck-scene-desc">
-          Mavi bir gökyüzü çemberinin önünde, üzerinde BONUS NAKLİYAT yazan gri ve mavi bir
+          Kırmızı bir gökyüzü çemberinin önünde, üzerinde BONUS NAKLİYAT yazan gri ve kırmızı bir
           kamyon, 81 il tabelasının bulunduğu yolda ilerliyor.
         </desc>
 
@@ -65,16 +65,16 @@ export function TruckScene() {
             <circle cx="468" cy="238" r="200" />
           </clipPath>
           <linearGradient id="ts-disc" x1="300" y1="70" x2="636" y2="430" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stopColor="#3f78ff" />
-            <stop offset="1" stopColor="#1e4dcc" />
+            <stop offset="0" stopColor="#f03030" />
+            <stop offset="1" stopColor="#b91c1c" />
           </linearGradient>
           <linearGradient id="ts-road" x1="0" y1="398" x2="0" y2="560" gradientUnits="userSpaceOnUse">
             <stop offset="0" stopColor="#111927" />
             <stop offset="1" stopColor="#07090d" />
           </linearGradient>
           <linearGradient id="ts-cab" x1="346" y1="90" x2="520" y2="206" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stopColor="#4279ff" />
-            <stop offset="1" stopColor="#2457e6" />
+            <stop offset="0" stopColor="#f03030" />
+            <stop offset="1" stopColor="#c81e1e" />
           </linearGradient>
           <pattern id="ts-dots" width="18" height="18" patternUnits="userSpaceOnUse">
             <circle cx="2" cy="2" r="1.5" fill="#ffffff" />
@@ -83,11 +83,11 @@ export function TruckScene() {
 
         {/* Uzak katman: bulutlar ve mavi gökyüzü çemberi */}
         <g className="ts-far">
-          <g className="ts-cloud ts-cloud-a" fill="#b8c8e4" opacity="0.42">
+          <g className="ts-cloud ts-cloud-a" fill="#e8c4c4" opacity="0.42">
             <rect x="50" y="64" width="88" height="16" rx="8" />
             <rect x="72" y="52" width="42" height="16" rx="8" />
           </g>
-          <g className="ts-cloud ts-cloud-b" fill="#c7d4ea" opacity="0.32">
+          <g className="ts-cloud ts-cloud-b" fill="#f0d4d4" opacity="0.32">
             <rect x="610" y="70" width="72" height="14" rx="7" />
             <rect x="634" y="59" width="34" height="14" rx="7" />
           </g>
@@ -116,7 +116,7 @@ export function TruckScene() {
             <rect x="110" y="222" width="40" height="176" fill="#101927" />
             <rect x="154" y="290" width="74" height="108" fill="#152136" />
 
-            <g fill="#4268b0" opacity="0.88">
+            <g fill="#a83a3a" opacity="0.88">
               <rect x="14" y="266" width="6" height="8" />
               <rect x="28" y="266" width="6" height="8" />
               <rect x="42" y="266" width="6" height="8" />
@@ -140,7 +140,7 @@ export function TruckScene() {
             <rect x="646" y="252" width="38" height="146" fill="#0c1832" />
             <rect x="688" y="292" width="32" height="106" fill="#122036" />
 
-            <g fill="#7da2ff">
+            <g fill="#ff9c9c">
               <rect x="610" y="200" width="6" height="8" />
               <rect x="624" y="200" width="6" height="8" />
               <rect x="610" y="218" width="6" height="8" />
@@ -163,7 +163,7 @@ export function TruckScene() {
           {/* 81 il yol tabelası */}
           <g className="ts-sign">
             <ellipse cx="657" cy="401" rx="25" ry="4" fill="#02040a" opacity="0.55" />
-            <rect x="653" y="338" width="8" height="62" rx="2" fill="#33445e" />
+            <rect x="653" y="338" width="8" height="62" rx="2" fill="#4a3333" />
             <g className="ts-sign-plate">
               <rect x="620" y="266" width="74" height="74" rx="10" fill="#eef2f8" />
               <rect
@@ -173,7 +173,7 @@ export function TruckScene() {
                 height="62"
                 rx="6"
                 fill="none"
-                stroke="#2d63f5"
+                stroke="#f03030"
                 strokeWidth="2.5"
               />
               <text x="657" y="306" textAnchor="middle" className="ts-sign-num">
@@ -189,26 +189,26 @@ export function TruckScene() {
         {/* Yol */}
         <g className="ts-road">
           <rect x="0" y="398" width="720" height="162" fill="url(#ts-road)" />
-          <rect x="0" y="398" width="720" height="3" fill="#2a3850" />
+          <rect x="0" y="398" width="720" height="3" fill="#4a2a2a" />
           <line
             className="ts-lane"
             x1="0"
             y1="472"
             x2="720"
             y2="472"
-            stroke="#40536f"
+            stroke="#5e4040"
             strokeWidth="5"
             strokeDasharray="38 34"
           />
-          <line x1="0" y1="543" x2="720" y2="543" stroke="#1c2737" strokeWidth="1.5" strokeDasharray="2 10" />
+          <line x1="0" y1="543" x2="720" y2="543" stroke="#2a1c1c" strokeWidth="1.5" strokeDasharray="2 10" />
           <ellipse cx="334" cy="402" rx="258" ry="11" fill="#02040a" opacity="0.6" />
         </g>
 
         {/* Hız çizgileri */}
         <g className="ts-speed" fill="none" strokeLinecap="round">
-          <line className="ts-speed-1" x1="20" y1="226" x2="60" y2="226" stroke="#8fb0ff" strokeWidth="4" />
-          <line className="ts-speed-2" x1="34" y1="266" x2="58" y2="266" stroke="#486499" strokeWidth="4" />
-          <line className="ts-speed-3" x1="10" y1="318" x2="52" y2="318" stroke="#2d63f5" strokeWidth="4" />
+          <line className="ts-speed-1" x1="20" y1="226" x2="60" y2="226" stroke="#ffb3b3" strokeWidth="4" />
+          <line className="ts-speed-2" x1="34" y1="266" x2="58" y2="266" stroke="#8a4a4a" strokeWidth="4" />
+          <line className="ts-speed-3" x1="10" y1="318" x2="52" y2="318" stroke="#f03030" strokeWidth="4" />
         </g>
 
         {/* Kamyon */}
@@ -230,7 +230,7 @@ export function TruckScene() {
             {/* Kasa */}
             <rect x="8" y="34" width="332" height="170" rx="8" fill="#eaedf4" />
             <rect x="8" y="34" width="332" height="12" rx="6" fill="#ffffff" opacity="0.65" />
-            <path d="M8 174H340V196Q340 204 332 204H16Q8 204 8 196Z" fill="#2d63f5" />
+            <path d="M8 174H340V196Q340 204 332 204H16Q8 204 8 196Z" fill="#f03030" />
 
             <text x="34" y="123" className="ts-brand" fill="#0a0e16">
               BONUS
@@ -241,13 +241,13 @@ export function TruckScene() {
 
             <g>
               <rect x="42" y="54" width="96" height="28" rx="14" fill="#0b1220" />
-              <circle cx="57" cy="68" r="3.5" fill="#7da2ff" />
+              <circle cx="57" cy="68" r="3.5" fill="#ff9c9c" />
               <text x="67" y="72.5" className="ts-tag" fill="#e9eef6">
                 81 İL
               </text>
             </g>
 
-            <g fill="none" stroke="#2d63f5" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
+            <g fill="none" stroke="#f03030" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
               <path d="M306 78V58M300 64l6-6 6 6" />
               <path d="M320 78V58M314 64l6-6 6 6" />
             </g>
@@ -257,7 +257,7 @@ export function TruckScene() {
             <circle cx="324" cy="48" r="2" fill="#b3bfd1" />
 
             <text x="38" y="193" className="ts-band-text" fill="#ffffff">
-              EVDEN EVE · ŞEHİRLER ARASI
+              KOLİ · PALET · MÜHÜRLÜ
             </text>
             <path
               d="M300 188h20m-7-6 7 6-7 6"
@@ -277,7 +277,7 @@ export function TruckScene() {
             <path d="M385 106H397L383 133H378Z" fill="#35507e" opacity="0.75" />
             <path d="M405 106H411L397 133H391Z" fill="#35507e" opacity="0.4" />
 
-            <rect x="362" y="142" width="96" height="58" rx="4" fill="none" stroke="#1a49c4" strokeWidth="2" />
+            <rect x="362" y="142" width="96" height="58" rx="4" fill="none" stroke="#c81e1e" strokeWidth="2" />
             <rect x="437" y="149" width="17" height="5" rx="2.5" fill="#0a1220" />
 
             <path d="M454 110H467" stroke="#0a1220" strokeWidth="3" strokeLinecap="round" />
@@ -301,7 +301,7 @@ export function TruckScene() {
                 <line y1="-9" y2="-18" transform="rotate(216)" />
                 <line y1="-9" y2="-18" transform="rotate(288)" />
               </g>
-              <circle r="6.5" fill="#2d63f5" />
+              <circle r="6.5" fill="#f03030" />
             </g>
             <circle r="42" fill="none" stroke="#1b2434" strokeWidth="3" />
             <path
@@ -325,7 +325,7 @@ export function TruckScene() {
                 <line y1="-9" y2="-18" transform="rotate(216)" />
                 <line y1="-9" y2="-18" transform="rotate(288)" />
               </g>
-              <circle r="6.5" fill="#2d63f5" />
+              <circle r="6.5" fill="#f03030" />
             </g>
             <circle r="42" fill="none" stroke="#1b2434" strokeWidth="3" />
             <path
@@ -349,7 +349,7 @@ export function TruckScene() {
                 <line y1="-9" y2="-18" transform="rotate(216)" />
                 <line y1="-9" y2="-18" transform="rotate(288)" />
               </g>
-              <circle r="6.5" fill="#2d63f5" />
+              <circle r="6.5" fill="#f03030" />
             </g>
             <circle r="42" fill="none" stroke="#1b2434" strokeWidth="3" />
             <path

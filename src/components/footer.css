@@ -3,7 +3,7 @@
   padding-top: clamp(3.5rem, 6vw, 5.25rem);
   background-color: var(--color-ink);
   background-image:
-    radial-gradient(circle at 0% 100%, rgba(45, 99, 245, 0.18), transparent 36%),
+    radial-gradient(circle at 0% 100%, rgba(240, 48, 48, 0.18), transparent 36%),
     radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1.2px);
   background-size:
     100% 100%,
@@ -25,16 +25,12 @@
 }
 
 .footer-mark {
-  width: 3.9rem;
-  height: 3.9rem;
-  color: #4f7dff;
-  transition:
-    color 0.25s ease,
-    transform 0.45s var(--ease-out-expo);
+  width: 5.2rem;
+  height: 2.93rem;
+  transition: transform 0.45s var(--ease-out-expo);
 }
 
 .footer-brand:hover .footer-mark {
-  color: var(--color-sky);
   transform: translateX(3px);
 }
 
@@ -153,7 +149,7 @@
 
 .footer-cols a svg {
   flex: none;
-  color: var(--color-sky);
+  color: var(--color-rose);
 }
 
 .footer-bottom {
@@ -220,8 +216,8 @@
 }
 
 .footer-top:hover .footer-top-icon {
-  border-color: var(--color-cobalt);
-  background-color: var(--color-cobalt);
+  border-color: var(--color-red);
+  background-color: var(--color-red);
   transform: translateY(-3px);
 }
 

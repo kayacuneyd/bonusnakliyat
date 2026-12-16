@@ -13,7 +13,7 @@
   right: -10rem;
   width: 34rem;
   height: 34rem;
-  border: 1px solid rgba(45, 99, 245, 0.14);
+  border: 1px solid rgba(240, 48, 48, 0.14);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -25,7 +25,7 @@
   right: -3rem;
   width: 20rem;
   height: 20rem;
-  border: 1px dashed rgba(45, 99, 245, 0.22);
+  border: 1px dashed rgba(240, 48, 48, 0.22);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -49,10 +49,10 @@
   display: inline-block;
   margin-top: 2.2rem;
   padding: 1rem 1.35rem 1.1rem;
-  border: 1px solid #b7c9f4;
+  border: 1px solid #f0b8b8;
   border-radius: 3px;
-  background-color: #edf2ff;
-  box-shadow: 7px 7px 0 rgba(45, 99, 245, 0.13);
+  background-color: #fff1f1;
+  box-shadow: 7px 7px 0 rgba(240, 48, 48, 0.13);
   transform: rotate(-1.6deg);
 }
 
@@ -64,7 +64,7 @@
   line-height: 1;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--color-cobalt);
+  color: var(--color-red-deep);
 }
 
 .why-ticket-text {
@@ -133,7 +133,7 @@
 }
 
 .why-figure-accent {
-  color: var(--color-cobalt);
+  color: var(--color-red-deep);
 }
 
 .why-unit {

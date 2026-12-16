@@ -1,7 +1,7 @@
 /**
  * Bonus Nakliyat — iletişim ayarları
  * ------------------------------------------------------------------
- * Telefon, WhatsApp, e-posta ve hazır mesaj şablonunu buradan değiştirin.
+ * Telefon, WhatsApp, e-posta, Instagram ve hazır mesaj şablonunu buradan değiştirin.
  *
  * Site yayındayken en hızlı yöntem:
  *   1. Sunucudaki  site-config.js  dosyasını bir metin düzenleyiciyle açın.
@@ -12,31 +12,35 @@
  * `npm run build` bu dosyayı olduğu gibi dist/site-config.js içine kopyalar.
  *
  * Not: Tırnak işaretlerini silmeyin, satır sonlarına virgül koymayı unutmayın.
- * Telefonu "+90 555 111 22 33", "0555 111 22 33" veya "5551112233"
+ * Telefonu "+90 545 202 66 87", "0545 202 66 87" veya "5452026687"
  * biçimlerinden herhangi biriyle yazabilirsiniz; WhatsApp ve arama
  * bağlantıları otomatik olarak doğru biçime çevrilir.
  */
 window.BONUS_SITE_CONFIG = {
   // Telefon numarası (sitede görünen ve "ara" bağlantısında kullanılan numara)
-  phone: '+90 545 809 34 52',
+  phone: '+90 545 202 66 87',
 
   // WhatsApp numarası telefondan farklıysa yazın; aynıysa boş bırakın.
-  whatsappNumber: '+90 545 809 34 52',
+  whatsappNumber: '+90 545 202 66 87',
 
   // E-posta adresi
   email: 'bonusnakliyat@gmail.com',
 
+  // Instagram kullanıcı adı (@ ile ya da yalnızca kullanıcı adı)
+  instagram: '@bonusnakliyat',
+
   // E-posta konusu
-  mailSubject: 'Nakliyat teklifi talebi',
+  mailSubject: 'Ticari yük sevkiyatı teklif talebi',
 
   // Boş mesajla tıklanınca WhatsApp / e-postaya hazır gelen şablon.
   // Her satır ayrı bir öğedir; boş satır bırakmak için '' kullanın.
   messageTemplate: [
-    'Merhaba, taşınma için bilgi almak istiyorum.',
+    'Merhaba, ticari yük sevkiyatı için bilgi almak istiyorum.',
     '',
-    'Nereden:',
-    'Nereye:',
-    'Taşınma tarihi:',
-    'Eşya durumu:',
+    'Yük tipi (koli / palet / sanayi-kaba eşya):',
+    'Çıkış noktası:',
+    'Varış noktası:',
+    'Mühürlü sevkiyat gerekli mi?:',
+    'Planlanan tarih / sıklık:',
   ],
 };

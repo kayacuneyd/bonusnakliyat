@@ -3,7 +3,7 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "Bonus Nakliyat — evden eve ve şehirler arası nakliyat için tek sayfalık tanıtım sitesi.",
+  "description": "Bonus Nakliyat — koli, palet, sanayi & kaba eşya ve mühürlü ticari yük taşımacılığı için tek sayfalık tanıtım sitesi.",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

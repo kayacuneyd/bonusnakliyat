@@ -2,14 +2,14 @@ import { Icon } from './Icon';
 import './marquee.css';
 
 const items = [
-  'Evden eve nakliyat',
-  'Şehirler arası',
-  '81 il',
-  'Paketleme',
-  'Montaj & demontaj',
-  'Sigortalı taşıma',
-  'Ofis taşıma',
-  'Parça eşya',
+  'Koli & palet taşımacılığı',
+  'Sanayi & kaba eşya',
+  'Mühürlü taşımacılık',
+  '81 il sevkiyat',
+  'Düzenli ticari yük',
+  'Atölye & fabrika çıkışı',
+  'Depo & tedarikçi sevkiyatı',
+  'Araç & teslim planı',
 ];
 
 export function Marquee() {

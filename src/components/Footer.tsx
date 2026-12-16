@@ -4,14 +4,14 @@ import { mailtoUrl, navItems, site, whatsappUrl } from '../lib/site';
 import './footer.css';
 
 const footerServices = [
-  'Evden eve nakliyat',
-  'Şehirler arası nakliyat',
-  'Ofis & iş yeri taşıma',
-  'Parça eşya taşıma',
-  'Paketleme & montaj',
+  'Koli & palet taşımacılığı',
+  'Sanayi & kaba eşya taşımacılığı',
+  'Mühürlü taşımacılık',
+  'Düzenli sevkiyat & rota planı',
+  'Yükleme & elleçleme koordinasyonu',
 ];
 
-const footerTags = ['81 il', 'Sigortalı taşıma', 'Montaj & demontaj'];
+const footerTags = ['81 il sevkiyat', 'Mühürlü taşımacılık', 'Ticari yük odağı'];
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -29,10 +29,10 @@ export function Footer() {
               </span>
             </a>
 
-            <p className="display footer-tagline">Yeni adresinize tatlı bir telaşla.</p>
+            <p className="display footer-tagline">Yükünüz hazır, sevkiyat planlı.</p>
             <p className="footer-copy">
-              Evden eve ve şehirler arası nakliyat. Türkiye&apos;nin 81 ilinde, kapınızdan
-              kapınıza.
+              Koli, palet, sanayi &amp; kaba eşya ve mühürlü taşımacılık. Türkiye&apos;nin 81 ilinde
+              ticari yük sevkiyatı.
             </p>
 
             <ul className="footer-tags" aria-label="Öne çıkanlar">
@@ -84,6 +84,12 @@ export function Footer() {
                   <a href={site.phoneHref}>
                     <Icon name="phone" size={16} />
                     {site.phoneDisplay}
+                  </a>
+                </li>
+                <li>
+                  <a href={site.instagramUrl} target="_blank" rel="noopener noreferrer">
+                    <Icon name="instagram" size={16} />
+                    {site.instagramDisplay}
                   </a>
                 </li>
               </ul>

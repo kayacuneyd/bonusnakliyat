@@ -1,10 +1,11 @@
 .contact {
   position: relative;
   padding-block: clamp(4.75rem, 8.5vw, 8.25rem);
-  background-color: var(--color-cobalt);
+  background-color: var(--color-red);
   background-image:
-    radial-gradient(circle at 8% 100%, rgba(9, 28, 94, 0.55), transparent 42%),
-    radial-gradient(circle at 100% 0%, rgba(111, 150, 255, 0.35), transparent 34%);
+    linear-gradient(rgba(7, 9, 13, 0.15), rgba(7, 9, 13, 0.15)),
+    radial-gradient(circle at 8% 100%, rgba(80, 6, 6, 0.55), transparent 42%),
+    radial-gradient(circle at 100% 0%, rgba(255, 179, 179, 0.32), transparent 34%);
   color: #fff;
   overflow: hidden;
 }
@@ -23,6 +24,13 @@
 .contact-ghost-mark {
   width: 100%;
   height: auto;
+  padding: 0;
+  border-radius: 0;
+  background-color: transparent;
+}
+
+.contact-ghost-mark img {
+  filter: brightness(0) invert(1);
 }
 
 .contact-grid {
@@ -108,7 +116,7 @@
 }
 
 .contact-action--white .contact-action-icon {
-  background-color: var(--color-cobalt);
+  background-color: var(--color-red-deep);
   color: #fff;
 }
 
@@ -257,7 +265,7 @@
   font-weight: 600;
   line-height: 1.4;
   letter-spacing: 0.06em;
-  color: var(--color-cobalt);
+  color: var(--color-red-deep);
 }
 
 .contact-slip-body {

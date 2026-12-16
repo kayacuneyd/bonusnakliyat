@@ -4,35 +4,35 @@ import './why.css';
 const stats = [
   {
     prefix: '',
-    value: '10',
-    suffix: '+',
-    unit: 'Yıl',
-    title: 'Yol tecrübesi',
-    note: '2013’ten beri direksiyondayız; taşınma gününün telaşını ve neyin özen istediğini iyi biliriz.',
-  },
-  {
-    prefix: '',
     value: '81',
     suffix: '',
     unit: 'İl',
-    title: 'Hizmet ağı',
-    note: 'Şehir içi, şehirler arası... Türkiye’nin dört bir yanına evden eve ve parça eşya taşıma.',
+    title: 'Sevkiyat ağı',
+    note: 'Şehir içi ve şehirler arası; koli, palet ve kaba yük sevkiyatı Türkiye’nin 81 iline planlanır.',
   },
   {
     prefix: '',
-    value: '500',
-    suffix: '+',
-    unit: '',
-    title: 'Mutlu müşteri',
-    note: 'Yeni adresine güvenle yerleşen aileler ve işletmeler. En güzel referansımız, tavsiye üzerine gelenler.',
+    value: '3',
+    suffix: '',
+    unit: 'Yük grubu',
+    title: 'Odak alanı',
+    note: 'Koli-palet, sanayi-kaba eşya ve mühürlü taşımacılık; odağımız ticari yük sevkiyatı.',
   },
   {
-    prefix: '%',
-    value: '100',
+    prefix: '',
+    value: '13',
+    suffix: '+',
+    unit: 'Yıl',
+    title: 'Sahada',
+    note: '2013’ten beri taşımacılık operasyonu içindeyiz; yükün ölçüsüne ve güzergâha göre araç planı kuruyoruz.',
+  },
+  {
+    prefix: '',
+    value: 'Net',
     suffix: '',
     unit: '',
-    title: 'Sigortalı taşıma',
-    note: 'Eşyanız yolda güvence altında. Siz yeni evinizi düşünün, gerisi bizde.',
+    title: 'Operasyon netliği',
+    note: 'Yükleme, istifleme veya boşaltma için ek işçilik gerekiyorsa teklif aşamasında açıkça belirtilir.',
   },
 ];
 
@@ -49,26 +49,26 @@ export function WhyBonus() {
               Neden Bonus?
             </p>
             <h2 id="why-title" className="display h-section mt-5 text-balance">
-              Eşyanız emanet,
+              Ticari yükünüz emanet,
               <br />
-              <span className="text-cobalt">içiniz rahat.</span>
+              <span className="text-red">süreç net.</span>
             </h2>
             <p className="why-lead">
-              2013’ten bu yana insanların evini, ofisini yeni bir başlangıca taşıyoruz. İşimizin
-              özünde tek bir şey var: sizin evinize gösterdiğiniz özenin aynısını eşyanıza
-              göstermek.
+              Bonus Nakliyat ticari yük sevkiyatına odaklanır. Koli, palet, sanayi-kaba eşya ve
+              mühürlü sevkiyat işlerini; net kapsam, uygun araç ve zamanında teslim üzerinden
+              yürütürüz.
             </p>
 
             <div className="why-ticket" aria-hidden="true">
               <span className="why-ticket-label">Not / 01</span>
-              <p className="why-ticket-text">“Eşya değil, ev taşıyoruz.”</p>
+              <p className="why-ticket-text">“Önce kapsam, sonra yola çıkış.”</p>
             </div>
           </div>
 
           <div className="why-ledger" data-reveal style={revealDelay(100)}>
             <div className="why-ledger-head" aria-hidden="true">
-              <span>Bonus / rakamlarla</span>
-              <span>2013’ten beri</span>
+              <span>Bonus / operasyon</span>
+              <span>Ticari yük odağı</span>
             </div>
 
             <dl className="why-rows">

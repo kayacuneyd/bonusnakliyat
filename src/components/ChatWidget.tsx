@@ -157,7 +157,7 @@ export function ChatWidget() {
           tabIndex={teaser && !open ? 0 : -1}
         >
           <span className="chat-teaser-kicker">Bonus Nakliyat</span>
-          <span className="chat-teaser-text">Taşınma planınız var mı? Kısaca yazın.</span>
+          <span className="chat-teaser-text">Ticari yükünüz için hızlı teklif alın.</span>
         </button>
         <button
           type="button"
@@ -189,7 +189,7 @@ export function ChatWidget() {
             <p className="chat-title">Bonus Nakliyat</p>
             <p className="chat-status">
               <span className="chat-status-dot" aria-hidden="true" />
-              Bir mesaj uzağınızdayız
+              Hızlı teklif için buradayız
             </p>
           </div>
           <button type="button" className="chat-close" aria-label="Mesaj balonunu kapat" onClick={closeFromButton}>
@@ -198,12 +198,12 @@ export function ChatWidget() {
         </div>
 
         <div className="chat-body">
-          <p className="chat-msg">Merhaba! Nereden nereye taşınıyorsunuz?</p>
-          <p className="chat-msg">Kısaca yazın; WhatsApp ya da e-posta ile bize iletelim.</p>
+          <p className="chat-msg">Merhaba! Yük tipiniz ve çıkış-varış noktanız nedir?</p>
+          <p className="chat-msg">Koli, palet, sanayi-kaba eşya ya da mühürlü sevkiyat; kısaca yazın, WhatsApp veya e-posta ile bize iletin.</p>
 
           <div className="chat-compose">
             <label htmlFor="chat-note" className="chat-label">
-              Notunuz <span>(isteğe bağlı)</span>
+              Yük bilgisi <span>(isteğe bağlı)</span>
             </label>
             <textarea
               ref={textareaRef}
@@ -211,7 +211,7 @@ export function ChatWidget() {
               className="chat-input"
               rows={3}
               maxLength={500}
-              placeholder="Örn: Kadıköy'den Çankaya'ya, 3+1 ev, ay sonunda..."
+              placeholder="Örn: 6 palet, Tuzla'dan OSTİM'e, mühürlü, salı günü..."
               value={note}
               onChange={(event) => setNote(event.target.value)}
             />

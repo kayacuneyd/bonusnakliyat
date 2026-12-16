@@ -4,7 +4,7 @@ import { TruckScene } from './TruckScene';
 import { mailtoUrl, whatsappUrl } from '../lib/site';
 import './hero.css';
 
-const highlights = ['81 ilin tamamına hizmet', 'Sigortalı taşıma', 'Montaj & demontaj'];
+const highlights = ['Koli · palet · kaba yük', 'Mühürlü taşımacılık', '81 ilde sevkiyat'];
 
 export function Hero() {
   return (
@@ -14,22 +14,23 @@ export function Hero() {
       <div className="shell relative z-10 pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24 xl:pt-20">
         <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-3">
           <div className="lg:col-span-7 xl:col-span-7" data-reveal>
-            <p className="eyebrow text-[#a9b9d8]">
+            <p className="eyebrow text-[#ffc2c2]">
               <span className="eyebrow-index">81</span>
-              <span>Evden eve &amp; şehirler arası nakliyat</span>
+              <span>Koli · palet · sanayi &amp; kaba eşya</span>
             </p>
 
             <h1 className="display hero-title mt-6">
-              Taşınmak
+              Ticari yükünüz
               <br />
-              <span className="hero-title-blue">yorucu olmak</span>
+              <span className="hero-title-red">için planlı</span>
               <br />
-              zorunda değil.
+              sevkiyat.
             </h1>
 
             <p className="hero-lead mt-6 max-w-[35rem] text-pretty">
-              Kolisi, bandı, montajı, yolu... Hepsini biz hallederiz. Siz hangi gün taşınacağınızı
-              söyleyin; yeni evinizin ilk kahvesine odaklanın.
+              Koli, palet, sanayi-kaba eşya ve mühürlü sevkiyat... Yükünüzü 81 ilde araçla
+              güvenli ve zamanında taşıyoruz. Yük tipinizi, çıkış-varış noktanızı ve mühür
+              ihtiyacınızı yazın; uygun araç ve teslim planını hızlıca netleştirelim.
             </p>
 
             <div className="hero-actions mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -37,10 +38,10 @@ export function Hero() {
                 href={whatsappUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-cobalt w-full sm:w-auto"
+                className="btn btn-red w-full sm:w-auto"
               >
                 <Icon name="whatsapp" size={19} />
-                WhatsApp&apos;tan yaz
+                Hızlı teklif al
                 <span className="btn-icon">
                   <Icon name="arrow-up-right" size={18} />
                 </span>
@@ -83,7 +84,7 @@ export function Hero() {
                 </defs>
                 <text className="hero-stamp-text">
                   <textPath href="#hero-stamp-path" startOffset="0">
-                    EVDEN EVE • ŞEHİRLER ARASI • 81 İL •
+                    KOLİ • PALET • MÜHÜRLÜ • 81 İL •
                   </textPath>
                 </text>
               </svg>

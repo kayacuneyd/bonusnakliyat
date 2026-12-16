@@ -6,20 +6,20 @@ import './process.css';
 
 const steps = [
   {
-    title: 'Anlatın',
-    copy: 'Nereden nereye, hangi gün ve ne kadar eşya? WhatsApp’tan yazın ya da e-posta gönderin.',
+    title: 'Yükü tanımlayın',
+    copy: 'Koli, palet ya da sanayi-kaba eşya... Yük tipini, hacmini, çıkış ve varış noktasını WhatsApp’tan yazın ya da e-posta gönderin.',
   },
   {
     title: 'Planlayalım',
-    copy: 'Eşyanıza ve güzergâha göre net bir teklif çıkaralım; taşınma gününü birlikte belirleyelim.',
+    copy: 'Yükün ölçüsüne ve güzergâha göre uygun aracı, teslim penceresini ve varsa mühür ihtiyacını netleştirelim.',
   },
   {
-    title: 'Toplayalım',
-    copy: 'Ekibimiz gelsin; paketlesin, söksün, yüklesin. Kırılacak eşyalar ayrı bir özenle sarılsın.',
+    title: 'Yükleyelim',
+    copy: 'Belirlenen noktadan yük alınır, araca düzenli ve sabitlenmiş şekilde yüklenir. Gereken ek elleçleme kapsamı önceden teyit edilir.',
   },
   {
-    title: 'Yerleştirelim',
-    copy: 'Yeni adresinizde mobilyaları kuralım, kolileri odalara bırakalım. Gerisi sizin keyfinize kalsın.',
+    title: 'Teslim edelim',
+    copy: 'Mühürlü sevkiyatta mühür kontrolüyle birlikte, yük varış noktasında alıcıya veya depoya teslim edilir.',
   },
 ];
 
@@ -84,21 +84,21 @@ export function Process() {
       <div className="shell relative z-10">
         <div className="process-head">
           <div data-reveal>
-            <p className="eyebrow text-[#9fb2d3]">
+            <p className="eyebrow text-[#ffb8b8]">
               <span className="eyebrow-index">02</span>
               Nasıl çalışır?
             </p>
             <h2 id="process-title" className="display h-section mt-5 text-balance">
               Dört adımda
               <br />
-              <span className="text-sky">yeni adres.</span>
+              <span className="text-rose">planlı sevkiyat.</span>
             </h2>
           </div>
 
           <div data-reveal style={revealDelay(90)}>
             <p className="process-intro">
-              Karmaşık süreç yok. Siz anlatın, gerisini birlikte planlayalım: yükünüzü alalım, yeni
-              kapınıza bırakalım.
+              Karmaşık süreç yok. Yük tipini ve çıkış-varış noktasını iletin; araç, teslim ve mühür
+              planını birlikte netleştirelim.
             </p>
           </div>
         </div>
@@ -133,10 +133,10 @@ export function Process() {
         <div className="process-cta" data-reveal>
           <p className="process-cta-note">
             <span className="process-cta-dot" aria-hidden="true" />
-            İlk adım sadece bir mesaj uzağınızda.
+            İlk adım, yükünüzle ilgili kısa bir bilgi.
           </p>
           <button type="button" className="btn btn-white" onClick={requestChat}>
-            Taşınmayı konuşalım
+            Sevkiyatı planlayalım
             <span className="btn-icon">
               <Icon name="arrow-up-right" size={18} />
             </span>

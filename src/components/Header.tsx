@@ -113,10 +113,10 @@ export function Header() {
         <div className="hidden items-center gap-3 lg:flex">
           <span className="header-note">
             <span className="header-note-dot" aria-hidden="true" />
-            81 ilde hizmet
+            81 ilde sevkiyat
           </span>
-          <button type="button" className="btn btn-cobalt btn-sm" onClick={requestChat}>
-            Teklif al
+          <button type="button" className="btn btn-red btn-sm" onClick={requestChat}>
+            Hızlı teklif
             <span className="btn-icon">
               <Icon name="arrow-up-right" size={16} />
             </span>
@@ -154,10 +154,13 @@ export function Header() {
         </nav>
 
         <div className="mobile-menu-foot">
-          <p className="mobile-menu-title">Taşınma planınız mı var?</p>
-          <p className="mobile-menu-copy">Kısaca yazın; WhatsApp veya e-posta ile hemen iletin.</p>
-          <button type="button" className="btn btn-cobalt" onClick={openChatFromMenu}>
-            Teklif al
+          <p className="mobile-menu-title">Yükünüz için hızlı teklif alın</p>
+          <p className="mobile-menu-copy">
+            Yük tipi, çıkış-varış noktası ve mühür ihtiyacını kısaca yazın; araç planıyla dönüş
+            yapalım.
+          </p>
+          <button type="button" className="btn btn-red" onClick={openChatFromMenu}>
+            Hızlı teklif
             <span className="btn-icon">
               <Icon name="arrow-up-right" size={18} />
             </span>
@@ -174,6 +177,10 @@ export function Header() {
             <a href={site.phoneHref}>
               <Icon name="phone" size={17} />
               {site.phoneDisplay}
+            </a>
+            <a href={site.instagramUrl} target="_blank" rel="noopener noreferrer">
+              <Icon name="instagram" size={17} />
+              {site.instagramDisplay}
             </a>
           </div>
         </div>

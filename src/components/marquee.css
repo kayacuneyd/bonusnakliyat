@@ -10,7 +10,8 @@
   position: relative;
   padding-block: 0.8rem;
   overflow: hidden;
-  background-color: var(--color-cobalt);
+  background-color: var(--color-red);
+  background-image: linear-gradient(rgba(7, 9, 13, 0.14), rgba(7, 9, 13, 0.14));
   color: #fff;
   border-block: 1px solid rgba(255, 255, 255, 0.24);
   box-shadow: 0 16px 32px -22px rgba(7, 9, 13, 0.6);
@@ -50,7 +51,7 @@
 
 .marquee-star {
   flex: none;
-  color: #bfd2ff;
+  color: #ffd0d0;
 }
 
 @media (min-width: 1024px) {

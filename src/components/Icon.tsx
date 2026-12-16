@@ -22,7 +22,8 @@ export type IconName =
   | 'pin'
   | 'asterisk'
   | 'send'
-  | 'plus';
+  | 'plus'
+  | 'instagram';
 
 type IconProps = SVGProps<SVGSVGElement> & {
   name: IconName;
@@ -154,6 +155,13 @@ const strokePaths: Record<string, ReactNode> = {
     <>
       <path d="M12 5v14" />
       <path d="M5 12h14" />
+    </>
+  ),
+  instagram: (
+    <>
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <path d="M17.5 6.5h.01" />
     </>
   ),
 };

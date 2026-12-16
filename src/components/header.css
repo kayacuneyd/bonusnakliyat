@@ -38,16 +38,12 @@
 }
 
 .brand-mark {
-  width: 3.15rem;
-  height: 3.15rem;
-  color: #4f7dff;
-  transition:
-    color 0.25s ease,
-    transform 0.45s var(--ease-out-expo);
+  width: 4.35rem;
+  height: 2.45rem;
+  transition: transform 0.45s var(--ease-out-expo);
 }
 
 .brand:hover .brand-mark {
-  color: var(--color-sky);
   transform: translateX(3px);
 }
 
@@ -103,7 +99,7 @@
   left: 0.8rem;
   height: 2px;
   border-radius: 2px;
-  background-color: var(--color-cobalt);
+  background-color: var(--color-red);
 }
 
 .header-note {
@@ -123,8 +119,8 @@
   width: 0.42rem;
   height: 0.42rem;
   border-radius: 50%;
-  background-color: var(--color-sky);
-  box-shadow: 0 0 0 3px rgba(143, 176, 255, 0.16);
+  background-color: var(--color-rose);
+  box-shadow: 0 0 0 3px rgba(255, 179, 179, 0.16);
 }
 
 .menu-toggle {
@@ -162,7 +158,7 @@
   padding: 5.75rem 1.25rem 2rem;
   overflow-y: auto;
   background:
-    radial-gradient(circle at 100% 0%, rgba(45, 99, 245, 0.28), transparent 42%),
+    radial-gradient(circle at 100% 0%, rgba(240, 48, 48, 0.28), transparent 42%),
     var(--color-ink);
   color: #fff;
   visibility: hidden;
@@ -209,7 +205,7 @@
 }
 
 .mobile-nav-link:hover {
-  color: var(--color-sky);
+  color: var(--color-rose);
 }
 
 .mobile-nav-index {
@@ -218,7 +214,7 @@
   font-size: 0.66rem;
   font-weight: 500;
   letter-spacing: 0.06em;
-  color: var(--color-sky);
+  color: var(--color-rose);
 }
 
 .mobile-nav-arrow {

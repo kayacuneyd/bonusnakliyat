@@ -13,10 +13,11 @@
   --color-mist: #d7dee9;
   --color-paper: #f3f5f8;
   --color-paper-2: #e8ecf3;
-  --color-cobalt: #2d63f5;
-  --color-cobalt-deep: #1f4fd4;
-  --color-sky: #8fb0ff;
-  --color-cloud: #c5d4f6;
+  --color-red: #f03030;
+  --color-red-deep: #c81e1e;
+  --color-red-darker: #a31818;
+  --color-rose: #ffb3b3;
+  --color-rose-soft: #ffd9d9;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -71,17 +72,17 @@
   }
 
   ::selection {
-    background-color: var(--color-cobalt);
+    background-color: var(--color-red-deep);
     color: #fff;
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-cobalt);
+    outline: 2px solid var(--color-red);
     outline-offset: 3px;
   }
 
   .on-dark :focus-visible,
-  .on-blue :focus-visible {
+  .on-red :focus-visible {
     outline-color: #fff;
   }
 }
@@ -95,18 +96,22 @@
   }
 
   .logo-mark {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     flex: none;
-    aspect-ratio: 1;
-    background-color: currentColor;
-    -webkit-mask-image: var(--logo-mask);
-    mask-image: var(--logo-mask);
-    -webkit-mask-repeat: no-repeat;
-    mask-repeat: no-repeat;
-    -webkit-mask-position: 50% 50%;
-    mask-position: 50% 50%;
-    -webkit-mask-size: 124%;
-    mask-size: 124%;
+    aspect-ratio: 16 / 9;
+    padding: 0.16em;
+    overflow: hidden;
+    border-radius: 0.22em;
+    background-color: #fff;
+  }
+
+  .logo-mark img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
 
   .display {
@@ -141,7 +146,7 @@
     height: 1.65rem;
     padding-inline: 0.3rem;
     border-radius: 2px;
-    background-color: var(--color-cobalt);
+    background-color: var(--color-red-deep);
     color: #fff;
     font-size: 0.62rem;
     letter-spacing: 0.04em;
@@ -200,16 +205,16 @@
     transform: translate(2px, -2px);
   }
 
-  .btn-cobalt {
-    --btn-bg: var(--color-cobalt);
+  .btn-red {
+    --btn-bg: var(--color-red-deep);
     --btn-fg: #fff;
-    --btn-border: var(--color-cobalt);
+    --btn-border: var(--color-red-deep);
   }
 
-  .btn-cobalt:hover {
-    --btn-bg: var(--color-cobalt-deep);
-    --btn-border: var(--color-cobalt-deep);
-    box-shadow: 0 16px 34px -16px rgba(45, 99, 245, 0.8);
+  .btn-red:hover {
+    --btn-bg: var(--color-red-darker);
+    --btn-border: var(--color-red-darker);
+    box-shadow: 0 16px 34px -16px rgba(240, 48, 48, 0.65);
   }
 
   .btn-ghost-dark {
@@ -288,7 +293,7 @@
 
   .text-link:hover {
     gap: 0.8rem;
-    color: var(--color-cobalt);
+    color: var(--color-red-deep);
   }
 
   .skip-link {

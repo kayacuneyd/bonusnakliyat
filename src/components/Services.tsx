@@ -3,7 +3,11 @@ import { Icon } from './Icon';
 import { requestChat } from '../lib/site';
 import './services.css';
 
-const homeFeatures = ['Paketleme & ambalaj', 'Mobilya söküm–montaj', 'Sigortalı taşıma'];
+const freightFeatures = [
+  'Standart ticari koliler',
+  'İstiflenebilir paletli yükler',
+  'Düzenli sevkiyat planı',
+];
 
 const revealDelay = (ms: number) => ({ '--reveal-delay': `${ms}ms` }) as CSSProperties;
 
@@ -18,50 +22,51 @@ export function Services() {
               Hizmetler
             </p>
             <h2 id="services-title" className="display h-section mt-5 text-balance">
-              Bir koli de olsa,
+              Koli, palet, kaba yük:
               <br />
-              <span className="text-cobalt">koca bir ev de olsa.</span>
+              <span className="text-red">plan ona göre.</span>
             </h2>
           </div>
 
           <div data-reveal style={revealDelay(90)}>
             <p className="services-intro">
-              Evden eve, şehirler arası ya da tek parça... Türkiye&apos;nin 81 ilinde yanınızdayız.
-              Paketleme, taşıma ve montajı tek elden hallediyoruz.
+              Ticari yük sevkiyatına odaklanıyoruz. Koli ve paletten sanayi-kaba eşyaya, mühürlü
+              sevkiyattan düzenli rotalara kadar araçlı taşımacılığı net kapsamla planlıyoruz.
             </p>
             <button type="button" className="text-link mt-5" onClick={requestChat}>
-              Aklınızdaki işi anlatın
+              Yükünüz için teklif alın
               <Icon name="arrow-right" size={17} />
             </button>
           </div>
         </div>
 
         <div className="services-grid">
-          {/* 01 — Evden eve */}
+          {/* 01 — Koli & palet */}
           <article className="svc-card svc-dark svc-home" data-reveal>
             <div className="svc-top">
-              <span className="svc-num">01 / Evden eve</span>
-              <span className="svc-chip">Kapıdan kapıya</span>
+              <span className="svc-num">01 / Koli &amp; palet</span>
+              <span className="svc-chip">İstiflenebilir yük</span>
             </div>
 
             <div className="svc-home-main">
               <div className="min-w-0 flex-1">
                 <span className="svc-icon" aria-hidden="true">
-                  <Icon name="home" size={23} />
+                  <Icon name="box" size={23} />
                 </span>
-                <h3 className="display svc-title">Evden eve nakliyat</h3>
+                <h3 className="display svc-title">Koli ve palet taşımacılığı</h3>
                 <p className="svc-copy">
-                  Eşyalarınızı özenle paketliyor, güvenle taşıyor ve yeni evinizde kuruyoruz. Eski
-                  kapınızdan çıkış, yeni kapınıza yerleşme; tek ekip, tek plan.
+                  Standart ticari koliler, istiflenebilir paletli yükler ve düzenli sevkiyatlar
+                  için araçlı taşıma. Yükleme düzeni yük tipine göre planlanır; varışta teslim,
+                  önceden netleştirilen saat aralığıyla koordine edilir.
                 </p>
               </div>
 
               <div className="svc-route" aria-hidden="true">
-                <p className="svc-route-label">Rota · kapıdan kapıya</p>
+                <p className="svc-route-label">Rota · çıkıştan teslime</p>
                 <div className="svc-route-track">
                   <span className="svc-route-end">
-                    <Icon name="home" size={20} />
-                    <small>Eski ev</small>
+                    <Icon name="building" size={20} />
+                    <small>Çıkış</small>
                   </span>
                   <span className="svc-route-line">
                     <span className="svc-route-truck">
@@ -69,15 +74,15 @@ export function Services() {
                     </span>
                   </span>
                   <span className="svc-route-end svc-route-end--dest">
-                    <Icon name="home" size={20} />
-                    <small>Yeni ev</small>
+                    <Icon name="pin" size={20} />
+                    <small>Varış</small>
                   </span>
                 </div>
               </div>
             </div>
 
-            <ul className="svc-list" aria-label="Evden eve nakliyat kapsamı">
-              {homeFeatures.map((feature) => (
+            <ul className="svc-list" aria-label="Koli ve palet taşımacılığı kapsamı">
+              {freightFeatures.map((feature) => (
                 <li key={feature}>
                   <Icon name="check" size={13} strokeWidth={2.3} />
                   {feature}
@@ -93,111 +98,108 @@ export function Services() {
             </div>
           </article>
 
-          {/* 02 — Şehirler arası */}
-          <article className="svc-card svc-blue svc-intercity" data-reveal style={revealDelay(100)}>
+          {/* 02 — Sanayi & kaba eşya */}
+          <article className="svc-card svc-red svc-intercity" data-reveal style={revealDelay(100)}>
             <div className="svc-top">
-              <span className="svc-num">02 / Şehirler arası</span>
-              <span className="svc-chip">Tüm Türkiye</span>
+              <span className="svc-num">02 / Sanayi &amp; kaba eşya</span>
+              <span className="svc-chip">Ağır &amp; hacimli</span>
             </div>
 
             <div className="svc-81-wrap" aria-hidden="true">
               <span className="svc-81">81</span>
               <span className="svc-81-label">
-                ilin
+                ilde
                 <br />
-                tamamına
+                sevkiyat ağı
               </span>
             </div>
 
-            <h3 className="display svc-title">Şehirler arası nakliyat</h3>
+            <h3 className="display svc-title">Sanayi ve kaba eşya taşımacılığı</h3>
             <p className="svc-copy">
-              Şehir içi ya da şehirler arası; Türkiye&apos;nin 81 iline evden eve ve parça eşya
-              taşıma. Nereden kalkarsanız kalkın, kapınızdan alır yeni kapınıza teslim ederiz.
+              Atölye ve fabrika çıkışı malzeme, ağır veya hacimli ticari ürünler ve kaba yükler
+              için uygun araç ve yükleme düzeni. Yükün ölçüsü ve teslim noktası netleştirilir;
+              sevkiyat buna göre planlanır.
             </p>
 
             <div className="svc-plates" aria-hidden="true">
-              <span className="svc-plates-label">Örnek rotalar</span>
+              <span className="svc-plates-label">Örnek yükler</span>
               <div className="svc-plates-list">
-                <span className="svc-plate">
-                  34 <Icon name="arrow-right" size={13} /> 06
-                </span>
-                <span className="svc-plate">
-                  35 <Icon name="arrow-right" size={13} /> 65
-                </span>
-                <span className="svc-plate">
-                  61 <Icon name="arrow-right" size={13} /> 07
-                </span>
+                <span className="svc-plate">Makine &amp; aksam</span>
+                <span className="svc-plate">Hacimli ambalaj</span>
+                <span className="svc-plate">Atölye çıkışı</span>
               </div>
             </div>
 
             <div className="svc-foot" aria-hidden="true">
-              <span className="svc-foot-note">Kapınızdan kapınıza</span>
+              <span className="svc-foot-note">Ölçülü yükleme &amp; sabitleme</span>
               <span className="svc-arrow">
                 <Icon name="arrow-up-right" size={18} />
               </span>
             </div>
           </article>
 
-          {/* 03 — Ofis */}
+          {/* 03 — Mühürlü */}
           <article className="svc-card svc-light" data-reveal>
             <div className="svc-top">
-              <span className="svc-num">03 / Ofis</span>
-              <span className="svc-chip">Planlı taşıma</span>
+              <span className="svc-num">03 / Mühürlü</span>
+              <span className="svc-chip">Kurumsal güven</span>
             </div>
             <span className="svc-icon" aria-hidden="true">
-              <Icon name="building" size={23} />
+              <Icon name="shield" size={23} />
             </span>
-            <h3 className="display svc-title">Ofis &amp; iş yeri taşıma</h3>
+            <h3 className="display svc-title">Mühürlü taşımacılık</h3>
             <p className="svc-copy">
-              Dosyalar, ekipmanlar ve mobilyalar... İş akışınızı aksatmayan bir programla yeni
-              ofisinize taşıyalım.
+              Yükleme sonrası mühürlenen araçla, ticari güven gerektiren sevkiyatlar. Mühür
+              teslimde birlikte kontrol edilir; yük alıcıya mühürü bozulmadan teslim edilir.
             </p>
             <div className="svc-foot" aria-hidden="true">
-              <span className="svc-foot-note">Düzenli &amp; planlı</span>
+              <span className="svc-foot-note">Yükleme sonrası mühür</span>
               <span className="svc-arrow">
                 <Icon name="arrow-up-right" size={18} />
               </span>
             </div>
           </article>
 
-          {/* 04 — Parça eşya */}
+          {/* 04 — Düzenli sevkiyat */}
           <article className="svc-card svc-gray" data-reveal style={revealDelay(80)}>
             <div className="svc-top">
-              <span className="svc-num">04 / Parça</span>
-              <span className="svc-chip">Az eşya</span>
+              <span className="svc-num">04 / Sevkiyat</span>
+              <span className="svc-chip">81 il</span>
             </div>
             <span className="svc-icon" aria-hidden="true">
-              <Icon name="box" size={23} />
+              <Icon name="clock" size={23} />
             </span>
-            <h3 className="display svc-title">Parça eşya taşıma</h3>
+            <h3 className="display svc-title">Düzenli sevkiyat &amp; rota planı</h3>
             <p className="svc-copy">
-              Tek bir koltuk, buzdolabı ya da birkaç koli... Az eşyanız varsa boşuna büyük araç
-              tutmayın; diğer yüklerle birleştirip maliyeti düşürelim.
+              Haftalık veya dönemsel sevkiyatlarınız için araç ve teslim takvimi. Çıkış-varış
+              noktalarına göre yükler planlanır; tekrarlayan ticari yüklerde düzenli bir akış
+              kurulur.
             </p>
             <div className="svc-foot" aria-hidden="true">
-              <span className="svc-foot-note">Küçük yük, düzgün iş</span>
+              <span className="svc-foot-note">Planlı araç &amp; teslim takvimi</span>
               <span className="svc-arrow">
                 <Icon name="arrow-up-right" size={18} />
               </span>
             </div>
           </article>
 
-          {/* 05 — Paketleme & montaj */}
+          {/* 05 — Yükleme & elleçleme */}
           <article className="svc-card svc-graphite" data-reveal style={revealDelay(160)}>
             <div className="svc-top">
-              <span className="svc-num">05 / Paketleme</span>
-              <span className="svc-chip">Anahtar teslim</span>
+              <span className="svc-num">05 / Operasyon</span>
+              <span className="svc-chip">Net kapsam</span>
             </div>
             <span className="svc-icon" aria-hidden="true">
               <Icon name="tape" size={23} />
             </span>
-            <h3 className="display svc-title">Paketleme &amp; montaj</h3>
+            <h3 className="display svc-title">Yükleme &amp; elleçleme</h3>
             <p className="svc-copy">
-              Koli, bant, balonlu naylon ve doğru ambalaj bizden. İsterseniz mobilyalarınızın
-              sökümünü ve yeni evde montajını da ekibimiz yapar.
+              Yükleme, istifleme veya boşaltmada ek işçilik/elleçleme gerekiyorsa, işin niteliğine
+              göre önceden netleştirilir. Hangi adımın araçla sevkiyata, hangisinin ek elleçlemeye
+              dahil olduğu teklif aşamasında açıkça belirtilir.
             </p>
             <div className="svc-foot" aria-hidden="true">
-              <span className="svc-foot-note">Kırılacaklara ayrı özen</span>
+              <span className="svc-foot-note">Teklifte net sorumluluk</span>
               <span className="svc-arrow">
                 <Icon name="arrow-up-right" size={18} />
               </span>

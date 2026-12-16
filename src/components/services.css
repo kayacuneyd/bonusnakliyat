@@ -113,7 +113,7 @@
   z-index: 0;
   pointer-events: none;
   background-image:
-    radial-gradient(circle at 88% 8%, rgba(45, 99, 245, 0.42), transparent 44%),
+    radial-gradient(circle at 88% 8%, rgba(240, 48, 48, 0.42), transparent 44%),
     radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1.2px);
   background-size:
     100% 100%,
@@ -122,9 +122,10 @@
   mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.35) 72%, transparent 100%);
 }
 
-.svc-blue,
+.svc-red,
 .svc-intercity {
-  background-color: var(--color-cobalt);
+  background-color: var(--color-red);
+  background-image: linear-gradient(rgba(7, 9, 13, 0.14), rgba(7, 9, 13, 0.14));
   color: #fff;
 }
 
@@ -177,7 +178,7 @@
 }
 
 .svc-intercity:hover {
-  box-shadow: 0 26px 42px -24px rgba(31, 79, 212, 0.7);
+  box-shadow: 0 26px 42px -24px rgba(200, 30, 30, 0.55);
 }
 
 /* ---------- Kart içi tipografi ---------- */
@@ -198,7 +199,7 @@
   color: #9eafc8;
 }
 
-.svc-blue .svc-top,
+.svc-red .svc-top,
 .svc-intercity .svc-top {
   color: rgba(255, 255, 255, 0.9);
 }
@@ -224,18 +225,18 @@
   flex: none;
   width: 2.85rem;
   height: 2.85rem;
-  border: 1px solid rgba(143, 176, 255, 0.28);
+  border: 1px solid rgba(255, 179, 179, 0.28);
   border-radius: 4px;
-  background-color: rgba(143, 176, 255, 0.12);
-  color: var(--color-sky);
+  background-color: rgba(255, 179, 179, 0.12);
+  color: var(--color-rose);
   transition: transform 0.35s var(--ease-out-expo);
 }
 
 .svc-light .svc-icon,
 .svc-gray .svc-icon {
-  border-color: rgba(45, 99, 245, 0.2);
-  background-color: #edf2ff;
-  color: var(--color-cobalt);
+  border-color: rgba(200, 30, 30, 0.2);
+  background-color: #fff1f1;
+  color: var(--color-red-deep);
 }
 
 .svc-card:hover .svc-icon {
@@ -267,7 +268,7 @@
   color: #b4c0d1;
 }
 
-.svc-blue .svc-copy {
+.svc-red .svc-copy {
   color: rgba(255, 255, 255, 0.9);
 }
 
@@ -295,7 +296,7 @@
   color: #91a1b9;
 }
 
-.svc-blue .svc-foot-note {
+.svc-red .svc-foot-note {
   color: rgba(255, 255, 255, 0.78);
 }
 
@@ -332,15 +333,15 @@
 
 .svc-home:hover .svc-arrow,
 .svc-graphite:hover .svc-arrow {
-  border-color: var(--color-cobalt);
-  background-color: var(--color-cobalt);
+  border-color: var(--color-red-deep);
+  background-color: var(--color-red-deep);
   color: #fff;
 }
 
 .svc-intercity:hover .svc-arrow {
   border-color: #fff;
   background-color: #fff;
-  color: var(--color-cobalt);
+  color: var(--color-red-deep);
 }
 
 .svc-light:hover .svc-arrow,
@@ -350,7 +351,7 @@
   color: #fff;
 }
 
-/* ---------- Evden eve kartı ---------- */
+/* ---------- Koli & palet kartı ---------- */
 
 .svc-home-main {
   display: flex;
@@ -390,11 +391,11 @@
   flex-direction: column;
   align-items: center;
   gap: 0.35rem;
-  color: #e8eef8;
+  color: #fff1f1;
 }
 
 .svc-route-end--dest {
-  color: var(--color-sky);
+  color: var(--color-rose);
 }
 
 .svc-route-end small {
@@ -413,7 +414,7 @@
   margin-top: 0.6rem;
   background-image: repeating-linear-gradient(
     90deg,
-    rgba(143, 176, 255, 0.65) 0 5px,
+    rgba(255, 179, 179, 0.65) 0 5px,
     transparent 5px 10px
   );
 }
@@ -426,9 +427,9 @@
   place-items: center;
   width: 1.8rem;
   height: 1.8rem;
-  border: 1px solid #6f96ff;
+  border: 1px solid #ff9c9c;
   border-radius: 3px;
-  background-color: var(--color-cobalt);
+  background-color: var(--color-red-deep);
   color: #fff;
   transform: translate(-50%, -50%);
   animation: svc-truck-move 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
@@ -468,7 +469,7 @@
 
 .svc-list svg {
   flex: none;
-  color: var(--color-sky);
+  color: var(--color-rose);
 }
 
 @media (min-width: 640px) and (max-width: 1023px) {
@@ -523,7 +524,7 @@
   line-height: 1.5;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #dce7ff;
+  color: #ffe0e0;
 }
 
 .svc-intercity .svc-title {

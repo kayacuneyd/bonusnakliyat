@@ -6,13 +6,15 @@
  *      — içerik buradan okunur; sunucudaki dosyayı düzenlemek yeniden build gerektirmez.
  *   2. Bu dosyadaki `defaults` — config dosyası yoksa ya da değer geçersizse yedek.
  *
- * Telefon, WhatsApp ve e-posta adresi; header, hero, iletişim bölümü, footer ve
- * sağ alttaki mesaj balonundaki tüm bağlantılara otomatik yansır.
+ * Telefon, WhatsApp, e-posta, Instagram ve hazır mesaj şablonu; header, hero,
+ * iletişim bölümü, footer ve sağ alttaki mesaj balonundaki tüm bağlantılara
+ * otomatik yansır.
  */
 export type SiteConfigInput = {
   phone?: string;
   whatsappNumber?: string;
   email?: string;
+  instagram?: string;
   mailSubject?: string;
   messageTemplate?: string | string[];
 };
@@ -24,16 +26,18 @@ declare global {
 }
 
 const defaults = {
-  phone: '+90 500 123 45 67',
-  email: 'info@bonusnakliyat.com',
-  mailSubject: 'Nakliyat teklifi talebi',
+  phone: '+90 545 202 66 87',
+  email: 'bonusnakliyat@gmail.com',
+  instagram: '@bonusnakliyat',
+  mailSubject: 'Ticari yük sevkiyatı teklif talebi',
   messageTemplate: [
-    'Merhaba, taşınma için bilgi almak istiyorum.',
+    'Merhaba, ticari yük sevkiyatı için bilgi almak istiyorum.',
     '',
-    'Nereden:',
-    'Nereye:',
-    'Taşınma tarihi:',
-    'Eşya durumu:',
+    'Yük tipi (koli / palet / sanayi-kaba eşya):',
+    'Çıkış noktası:',
+    'Varış noktası:',
+    'Mühürlü sevkiyat gerekli mi?:',
+    'Planlanan tarih / sıklık:',
   ].join('\n'),
 };
 
@@ -54,6 +58,15 @@ function normalizePhone(raw: string): string {
   if (digits.length === 11 && digits.startsWith('0')) digits = `90${digits.slice(1)}`;
   else if (digits.length === 10 && digits.startsWith('5')) digits = `90${digits}`;
   return digits;
+}
+
+function normalizeInstagram(raw: string): string {
+  return raw
+    .trim()
+    .replace(/^https?:\/\/(www\.)?instagram\.com\//i, '')
+    .replace(/^@+/, '')
+    .replace(/\/+$/, '')
+    .replace(/\?.*$/, '');
 }
 
 function resolveTemplate(value: string | string[] | undefined): string {
@@ -80,12 +93,18 @@ const whatsappNumber = normalizedWhatsapp.length >= 10 ? normalizedWhatsapp : ph
 const rawEmail = clean(runtime?.email);
 const email = rawEmail && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(rawEmail) ? rawEmail : defaults.email;
 
+const rawInstagram = clean(runtime?.instagram);
+const instagramHandle = normalizeInstagram(rawInstagram ?? defaults.instagram) || normalizeInstagram(defaults.instagram);
+
 export const site = {
   name: 'Bonus Nakliyat',
   email,
   phoneDisplay,
   phoneHref: `tel:+${phoneDigits}`,
   whatsappNumber,
+  instagramHandle,
+  instagramDisplay: `@${instagramHandle}`,
+  instagramUrl: `https://www.instagram.com/${instagramHandle}/`,
   mailSubject: clean(runtime?.mailSubject) ?? defaults.mailSubject,
   /** Boş mesajla tıklanınca hazır gelen şablon */
   messageTemplate: resolveTemplate(runtime?.messageTemplate),
@@ -117,5 +136,5 @@ export function requestChat(): void {
 export function messageWithNote(note: string): string {
   const cleanNote = note.trim();
   if (!cleanNote) return site.messageTemplate;
-  return `Merhaba, taşınma için bilgi almak istiyorum.\n\n${cleanNote}`;
+  return `Merhaba, ticari yük sevkiyatı için bilgi almak istiyorum.\n\n${cleanNote}`;
 }
