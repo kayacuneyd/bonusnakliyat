@@ -18,13 +18,13 @@
  */
 window.BONUS_SITE_CONFIG = {
   // Telefon numarası (sitede görünen ve "ara" bağlantısında kullanılan numara)
-  phone: '+90 500 123 45 67',
+  phone: '+90 545 809 34 52',
 
   // WhatsApp numarası telefondan farklıysa yazın; aynıysa boş bırakın.
-  whatsappNumber: '',
+  whatsappNumber: '+90 545 809 34 52',
 
   // E-posta adresi
-  email: 'info@bonusnakliyat.com',
+  email: 'bonusnakliyat@gmail.com',
 
   // E-posta konusu
   mailSubject: 'Nakliyat teklifi talebi',
